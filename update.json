@@ -1,6 +1,11 @@
 {
   "schema": 1,
   "channel": "android-test",
-  "status": "no_release",
-  "version": "0.0.0"
+  "status": "released",
+  "version": "0.8.1",
+  "version_code": 801,
+  "package": "com.gavornel.littlewonders.test",
+  "certificate_sha256": "3451d4374f6437213c43da7ba7e8e80e8308d4a4d088540d2a46935dac0429bd",
+  "sha256": "d448fb402641f9e3fe45546a4b1e0023938f731309158c1dbd5037ce26bc0b5e",
+  "size": 26464681
 }
