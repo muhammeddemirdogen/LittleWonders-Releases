@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "android-test",
   "status": "released",
-  "version": "0.8.4",
-  "version_code": 804,
+  "version": "0.8.5",
+  "version_code": 805,
   "package": "com.gavornel.littlewonders.test",
   "certificate_sha256": "3451d4374f6437213c43da7ba7e8e80e8308d4a4d088540d2a46935dac0429bd",
-  "sha256": "6f4a087a18e8c845d4ea4948b2ffb4684e3ab12b9c9ad7143e89e97b97877627",
+  "sha256": "c84caaa8f8ff0c2cca7016721233d7c5e7b3d2a9022e8fba20c0f680be26d094",
   "size": 26468777
 }
